@@ -1,6 +1,6 @@
 # Ex02 Django ORM Web Application
 ## Date: 16-11-26
-
+## Register No:26010888
 ## AIM
 To develop a Django Application to store and retrieve data from a Vehicle Service Database platform using Object Relational Mapping(ORM).
 
