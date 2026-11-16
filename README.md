@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-## Date: 
+## Date: 16-11-26
 
 ## AIM
 To develop a Django Application to store and retrieve data from a Vehicle Service Database platform using Object Relational Mapping(ORM).
@@ -23,6 +23,8 @@ Execute the migration files and update the database schema to match your Django 
 
 ### STEP 6:
 Create a superuser with full access rights to all models and data through the admin interface.
+USER=test
+PASS=test
 
 ### STEP 7:
 Apply the migration files of the created app to the database
