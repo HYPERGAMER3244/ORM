@@ -81,7 +81,7 @@ class Vehicle(models.Model):
 
 
 ## OUTPUT
-![app](images/1.png)
+![alt text](images/1.png)
 
 
 ## RESULT
